@@ -1,4 +1,4 @@
-# Week 1 - Project Tec
+# Week 1 - Project Tech
 
 ![octocat-1676298141382](https://user-images.githubusercontent.com/124573102/218483757-82eaa9b2-387d-46fb-a038-7abc9db335c1.png)
 
