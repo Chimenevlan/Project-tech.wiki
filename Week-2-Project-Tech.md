@@ -1,3 +1,5 @@
+## Theorie Lab 2
+
 **Wat moet er in een Read.me?** 
 * Bugs
 * Snelle handleiding 
@@ -5,3 +7,9 @@
 * Plaatjes 
 * Specs/Install
 * License (choosealicense.nl)
+
+**Git Workflow**
+1. Pull
+2. Add
+3. Commit
+4. Push 
