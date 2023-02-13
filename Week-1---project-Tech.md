@@ -2,7 +2,7 @@
 
 ## Wat heb ik gedaan in week 1?
 Bedacht welke feature ik wil gaan maken. Vervolgens dit uitgewerkt in schetsen. Job story gemaakt en requirements. Vervolgens heb ik ook weer wat opgefrist qua CSS en Java Script. Dit heb ik gedaan met CodeAcademy.
-Ook heb ik de oefening gemaakt voor de Terminal. Code: Q2hpbWVuZXZsYW4K
+Ook heb ik de oefening gemaakt voor de Terminal. Code: Q2hpbWVuZXZsYW4K.
 Graag wil ik nog wat zekerder worden in code schrijven. 
 
 ## Job story 
