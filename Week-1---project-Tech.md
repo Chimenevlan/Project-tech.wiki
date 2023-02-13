@@ -1,4 +1,7 @@
-# Week 1 - Project Tech 
+# Week 1 - Project Tec
+
+![octocat-1676298141382](https://user-images.githubusercontent.com/124573102/218483757-82eaa9b2-387d-46fb-a038-7abc9db335c1.png)
+
 
 ## Wat heb ik gedaan in week 1?
 Bedacht welke feature ik wil gaan maken. Vervolgens dit uitgewerkt in schetsen. Job story gemaakt en requirements. Vervolgens heb ik ook weer wat opgefrist qua CSS en Java Script. Dit heb ik gedaan met CodeAcademy.
